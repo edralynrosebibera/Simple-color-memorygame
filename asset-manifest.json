@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Simple-color-memorygame/static/css/main.12bbbc38.css",
+    "main.js": "/Simple-color-memorygame/static/js/main.cd0a18d9.js",
+    "static/js/453.96453769.chunk.js": "/Simple-color-memorygame/static/js/453.96453769.chunk.js",
+    "index.html": "/Simple-color-memorygame/index.html",
+    "main.12bbbc38.css.map": "/Simple-color-memorygame/static/css/main.12bbbc38.css.map",
+    "main.cd0a18d9.js.map": "/Simple-color-memorygame/static/js/main.cd0a18d9.js.map",
+    "453.96453769.chunk.js.map": "/Simple-color-memorygame/static/js/453.96453769.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.12bbbc38.css",
+    "static/js/main.cd0a18d9.js"
+  ]
+}
